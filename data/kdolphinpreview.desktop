@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=KDolphinPreview
+Icon=view-fullscreen
+Exec=kdolphinpreview -- %f
+Categories=Graphics;Viewer;
+NoDisplay=true
+Terminal=false

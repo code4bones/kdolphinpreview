@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Service
+MimeType=@MIME_TYPE@;
+Actions=fullscreen;
+X-KDE-Protocols=file
+X-KDE-MaxNumberOfUrls=1
+X-KDE-Priority=TopLevel
+
+[Desktop Action fullscreen]
+Name=View 3D Model in Full Screen
+Name[ru]=Просмотреть 3D-модель на весь экран
+Icon=view-fullscreen
+Exec=kdolphinpreview -- %f

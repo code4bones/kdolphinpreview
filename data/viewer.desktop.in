@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=KDolphinPreview 3D Viewer (@FORMAT_NAME@)
+Name[ru]=Просмотр 3D-моделей KDolphinPreview (@FORMAT_NAME@)
+Icon=view-fullscreen
+Exec=kdolphinpreview -- %f
+MimeType=@MIME_TYPE@;
+Categories=Graphics;Viewer;
+NoDisplay=true
+Terminal=false

@@ -1,0 +1,10 @@
+{
+    "CacheThumbnail": true,
+    "ThumbnailerVersion": 1,
+    "KPlugin": {
+        "Name": "KDolphinPreview — @FORMAT_NAME@",
+        "Name[ru]": "KDolphinPreview — @FORMAT_NAME@",
+        "MimeTypes": ["@MIME_TYPE@"],
+        "EnabledByDefault": true
+    }
+}
