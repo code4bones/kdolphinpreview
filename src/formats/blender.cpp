@@ -56,6 +56,8 @@ QStringList sandbox(const QString &executable, const QString &input, const QStri
         "--ro-bind", "/usr", "/usr", "--symlink", "usr/bin", "/bin",
         "--symlink", "usr/lib", "/lib", "--symlink", "usr/lib64", "/lib64",
         "--ro-bind-try", "/etc/ld.so.cache", "/etc/ld.so.cache",
+        // Ubuntu's BLAS and LAPACK symlinks resolve through update-alternatives.
+        "--ro-bind-try", "/etc/alternatives", "/etc/alternatives",
         "--ro-bind-try", "/etc/fonts", "/etc/fonts",
         "--proc", "/proc", "--dev", "/dev", "--tmpfs", "/tmp",
         "--ro-bind", input, "/input.blend", "--bind", output, "/out", "--chdir", "/tmp"

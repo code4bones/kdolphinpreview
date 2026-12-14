@@ -15,8 +15,9 @@ public:
 
         // Keep the importer and graphics driver out of the KIO worker.
         QProcess renderer;
+        renderer.setProcessChannelMode(QProcess::ForwardedErrorChannel);
         renderer.start("kdolphinpreview", {"--thumbnail", QString::number(size.width()),
-                                       QString::number(size.height()), request.url().toLocalFile()});
+                                           QString::number(size.height()), request.url().toLocalFile()});
         if (!renderer.waitForFinished(15000)) {
             renderer.kill();
             renderer.waitForFinished();
